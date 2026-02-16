@@ -1,0 +1,9 @@
+# Core dependencies for thermal image boundary detection
+opencv-python>=4.8.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Optional: For SAM2 segmentation (requires manual installation)
+# torch>=2.0.0
+# torchvision>=0.15.0
+# git+https://github.com/facebookresearch/segment-anything-2.git

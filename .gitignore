@@ -1,0 +1,12 @@
+venv
+Thermal Dogs and People.v1-resize-416x416.coco
+.idea
+.DS_Store
+
+results_opencv
+results_opencv2
+results_opencv3
+results_opencv4
+results_opencv5
+results_opencv6
+results_opencv7
